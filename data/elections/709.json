@@ -5,24 +5,42 @@
         "Id": 35161,
         "Name": "Immunology and Microbiology Society (IMSoc)"
     },
-    "Eligible": 0,
+    "Eligible": 37,
     "Voters": 0,
-    "NonVoters": 0,
+    "NonVoters": 37,
     "Votes": 0,
     "PostCount": 3,
     "CandidateCount": 0,
     "IndividualCandidateCount": 0,
-    "DateGenerated": "2026-05-15T20:09:17.2423304+01:00",
+    "DateGenerated": "2026-12-21T20:13:44.7752994+00:00",
     "Groups": [
         {
             "Name": "Age range",
             "Items": [
                 {
-                    "Name": "All other values",
+                    "Name": "18 - 21",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
+                    "NonVoters": 18,
+                    "Eligible": 18,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "22 - 25",
+                    "Voters": 0,
+                    "NonVoters": 18,
+                    "Eligible": 18,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "26 - 30",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
                 }
@@ -32,11 +50,11 @@
             "Name": "Data source",
             "Items": [
                 {
-                    "Name": "All other values",
+                    "Name": "FILE",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
+                    "NonVoters": 37,
+                    "Eligible": 37,
+                    "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
                 }
@@ -48,8 +66,8 @@
                 {
                     "Name": "All other values",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
+                    "NonVoters": 37,
+                    "Eligible": 37,
                     "IsOtherItem": true,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
@@ -60,11 +78,11 @@
             "Name": "Mode of study",
             "Items": [
                 {
-                    "Name": "All other values",
+                    "Name": "Full-time",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
+                    "NonVoters": 37,
+                    "Eligible": 37,
+                    "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
                 },
@@ -83,10 +101,55 @@
             "Name": "Residency",
             "Items": [
                 {
+                    "Name": "Aitken",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Ashcroft",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Bournbrook",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
                     "Name": "Pritchatts Park Village",
                     "Voters": 0,
                     "NonVoters": 0,
                     "Eligible": 0,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Pritchatts Road Studios",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "The Spinney",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
                     "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
@@ -97,11 +160,20 @@
             "Name": "Sex",
             "Items": [
                 {
-                    "Name": "All other values",
+                    "Name": "F",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
+                    "NonVoters": 26,
+                    "Eligible": 26,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "M",
+                    "Voters": 0,
+                    "NonVoters": 11,
+                    "Eligible": 11,
+                    "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
                 }
@@ -111,11 +183,61 @@
             "Name": "Student type",
             "Items": [
                 {
-                    "Name": "All other values",
+                    "Name": "Postgraduate Taught",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
+                    "NonVoters": 5,
+                    "Eligible": 5,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Undergraduate",
+                    "Voters": 0,
+                    "NonVoters": 32,
+                    "Eligible": 32,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                }
+            ]
+        },
+        {
+            "Name": "Year of study",
+            "Items": [
+                {
+                    "Name": "1st year",
+                    "Voters": 0,
+                    "NonVoters": 12,
+                    "Eligible": 12,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "2nd year",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "3rd year",
+                    "Voters": 0,
+                    "NonVoters": 8,
+                    "Eligible": 8,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "4th year",
+                    "Voters": 0,
+                    "NonVoters": 16,
+                    "Eligible": 16,
+                    "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
                 }
@@ -125,11 +247,47 @@
             "Name": "Department",
             "Items": [
                 {
-                    "Name": "All other values",
+                    "Name": "Biomedical Sciences",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
+                    "NonVoters": 3,
+                    "Eligible": 3,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Birmingham Medical School",
+                    "Voters": 0,
+                    "NonVoters": 29,
+                    "Eligible": 29,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Inst of Cancer / Genomic Sci",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Inst of Immunol + Immunoth",
+                    "Voters": 0,
+                    "NonVoters": 3,
+                    "Eligible": 3,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "School of Biosciences",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
                 }
@@ -139,11 +297,20 @@
             "Name": "College",
             "Items": [
                 {
-                    "Name": "All other values",
+                    "Name": "College of Life and Environmental Sciences",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "College of Medicine and Health",
+                    "Voters": 0,
+                    "NonVoters": 36,
+                    "Eligible": 36,
+                    "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
                 }
@@ -155,9 +322,23 @@
                 {
                     "Name": "All other values",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
+                    "NonVoters": 37,
+                    "Eligible": 37,
                     "IsOtherItem": true,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                }
+            ]
+        },
+        {
+            "Name": "Study Location",
+            "Items": [
+                {
+                    "Name": "Birmingham",
+                    "Voters": 0,
+                    "NonVoters": 37,
+                    "Eligible": 37,
+                    "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
                 }

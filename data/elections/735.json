@@ -5,24 +5,42 @@
         "Id": 41711,
         "Name": "Kharis On Campus"
     },
-    "Eligible": 0,
-    "Voters": 0,
-    "NonVoters": 0,
-    "Votes": 0,
+    "Eligible": 24,
+    "Voters": 13,
+    "NonVoters": 11,
+    "Votes": 37,
     "PostCount": 3,
-    "CandidateCount": 0,
-    "IndividualCandidateCount": 0,
-    "DateGenerated": "2026-05-15T20:09:22.827372+01:00",
+    "CandidateCount": 3,
+    "IndividualCandidateCount": 3,
+    "DateGenerated": "2026-12-21T20:13:53.0420765+00:00",
     "Groups": [
         {
             "Name": "Age range",
             "Items": [
                 {
-                    "Name": "All other values",
+                    "Name": "18 - 21",
+                    "Voters": 13,
+                    "NonVoters": 8,
+                    "Eligible": 21,
+                    "IsOtherItem": false,
+                    "Turnout": 61.9047619047619,
+                    "RelativeTurnout": 54.1666666666667
+                },
+                {
+                    "Name": "22 - 25",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
+                    "NonVoters": 2,
+                    "Eligible": 2,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "26 - 30",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
                 }
@@ -32,13 +50,13 @@
             "Name": "Data source",
             "Items": [
                 {
-                    "Name": "All other values",
-                    "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
-                    "Turnout": 0.0,
-                    "RelativeTurnout": 0.0
+                    "Name": "FILE",
+                    "Voters": 13,
+                    "NonVoters": 11,
+                    "Eligible": 24,
+                    "IsOtherItem": false,
+                    "Turnout": 54.1666666666667,
+                    "RelativeTurnout": 54.1666666666667
                 }
             ]
         },
@@ -47,12 +65,12 @@
             "Items": [
                 {
                     "Name": "All other values",
-                    "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
+                    "Voters": 13,
+                    "NonVoters": 11,
+                    "Eligible": 24,
                     "IsOtherItem": true,
-                    "Turnout": 0.0,
-                    "RelativeTurnout": 0.0
+                    "Turnout": 54.1666666666667,
+                    "RelativeTurnout": 54.1666666666667
                 }
             ]
         },
@@ -60,13 +78,13 @@
             "Name": "Mode of study",
             "Items": [
                 {
-                    "Name": "All other values",
-                    "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
-                    "Turnout": 0.0,
-                    "RelativeTurnout": 0.0
+                    "Name": "Full-time",
+                    "Voters": 13,
+                    "NonVoters": 11,
+                    "Eligible": 24,
+                    "IsOtherItem": false,
+                    "Turnout": 54.1666666666667,
+                    "RelativeTurnout": 54.1666666666667
                 },
                 {
                     "Name": "Writing-up - previously full-time.",
@@ -83,6 +101,60 @@
             "Name": "Residency",
             "Items": [
                 {
+                    "Name": "Battery Park",
+                    "Voters": 1,
+                    "NonVoters": 1,
+                    "Eligible": 2,
+                    "IsOtherItem": false,
+                    "Turnout": 50.0,
+                    "RelativeTurnout": 4.16666666666667
+                },
+                {
+                    "Name": "Belgrave View",
+                    "Voters": 1,
+                    "NonVoters": 0,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 4.16666666666667
+                },
+                {
+                    "Name": "Elgar Court",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Jarratt Hall",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Mason",
+                    "Voters": 1,
+                    "NonVoters": 0,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 4.16666666666667
+                },
+                {
+                    "Name": "Oak Brook Park",
+                    "Voters": 2,
+                    "NonVoters": 1,
+                    "Eligible": 3,
+                    "IsOtherItem": false,
+                    "Turnout": 66.6666666666666,
+                    "RelativeTurnout": 8.33333333333333
+                },
+                {
                     "Name": "Pritchatts Park Village",
                     "Voters": 0,
                     "NonVoters": 0,
@@ -90,6 +162,15 @@
                     "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Tennis Court",
+                    "Voters": 1,
+                    "NonVoters": 1,
+                    "Eligible": 2,
+                    "IsOtherItem": false,
+                    "Turnout": 50.0,
+                    "RelativeTurnout": 4.16666666666667
                 }
             ]
         },
@@ -97,13 +178,22 @@
             "Name": "Sex",
             "Items": [
                 {
-                    "Name": "All other values",
-                    "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
-                    "Turnout": 0.0,
-                    "RelativeTurnout": 0.0
+                    "Name": "F",
+                    "Voters": 6,
+                    "NonVoters": 6,
+                    "Eligible": 12,
+                    "IsOtherItem": false,
+                    "Turnout": 50.0,
+                    "RelativeTurnout": 25.0
+                },
+                {
+                    "Name": "M",
+                    "Voters": 7,
+                    "NonVoters": 5,
+                    "Eligible": 12,
+                    "IsOtherItem": false,
+                    "Turnout": 58.3333333333333,
+                    "RelativeTurnout": 29.1666666666667
                 }
             ]
         },
@@ -111,13 +201,54 @@
             "Name": "Student type",
             "Items": [
                 {
-                    "Name": "All other values",
+                    "Name": "Postgraduate Taught",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
+                    "NonVoters": 2,
+                    "Eligible": 2,
+                    "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Undergraduate",
+                    "Voters": 13,
+                    "NonVoters": 9,
+                    "Eligible": 22,
+                    "IsOtherItem": false,
+                    "Turnout": 59.0909090909091,
+                    "RelativeTurnout": 54.1666666666667
+                }
+            ]
+        },
+        {
+            "Name": "Year of study",
+            "Items": [
+                {
+                    "Name": "1st year",
+                    "Voters": 6,
+                    "NonVoters": 6,
+                    "Eligible": 12,
+                    "IsOtherItem": false,
+                    "Turnout": 50.0,
+                    "RelativeTurnout": 25.0
+                },
+                {
+                    "Name": "2nd year",
+                    "Voters": 6,
+                    "NonVoters": 4,
+                    "Eligible": 10,
+                    "IsOtherItem": false,
+                    "Turnout": 60.0,
+                    "RelativeTurnout": 25.0
+                },
+                {
+                    "Name": "3rd year",
+                    "Voters": 1,
+                    "NonVoters": 1,
+                    "Eligible": 2,
+                    "IsOtherItem": false,
+                    "Turnout": 50.0,
+                    "RelativeTurnout": 4.16666666666667
                 }
             ]
         },
@@ -125,13 +256,139 @@
             "Name": "Department",
             "Items": [
                 {
+                    "Name": "Accounting",
+                    "Voters": 1,
+                    "NonVoters": 0,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 4.16666666666667
+                },
+                {
                     "Name": "All other values",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
                     "IsOtherItem": true,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Civil Engineering",
+                    "Voters": 1,
+                    "NonVoters": 0,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 4.16666666666667
+                },
+                {
+                    "Name": "Economics",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Elec, Elec & Sys Engineering",
+                    "Voters": 1,
+                    "NonVoters": 1,
+                    "Eligible": 2,
+                    "IsOtherItem": false,
+                    "Turnout": 50.0,
+                    "RelativeTurnout": 4.16666666666667
+                },
+                {
+                    "Name": "Film and Creative Writing",
+                    "Voters": 1,
+                    "NonVoters": 0,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 4.16666666666667
+                },
+                {
+                    "Name": "History",
+                    "Voters": 1,
+                    "NonVoters": 0,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 4.16666666666667
+                },
+                {
+                    "Name": "Law",
+                    "Voters": 3,
+                    "NonVoters": 4,
+                    "Eligible": 7,
+                    "IsOtherItem": false,
+                    "Turnout": 42.8571428571429,
+                    "RelativeTurnout": 12.5
+                },
+                {
+                    "Name": "Mathematics",
+                    "Voters": 1,
+                    "NonVoters": 1,
+                    "Eligible": 2,
+                    "IsOtherItem": false,
+                    "Turnout": 50.0,
+                    "RelativeTurnout": 4.16666666666667
+                },
+                {
+                    "Name": "Mechanical Engineering",
+                    "Voters": 1,
+                    "NonVoters": 1,
+                    "Eligible": 2,
+                    "IsOtherItem": false,
+                    "Turnout": 50.0,
+                    "RelativeTurnout": 4.16666666666667
+                },
+                {
+                    "Name": "Metallurgy & Materials",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Political Sci & Intern'tl Stud",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "School of Psychology",
+                    "Voters": 1,
+                    "NonVoters": 0,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 4.16666666666667
+                },
+                {
+                    "Name": "Soc Policy, Sociology & Crimin",
+                    "Voters": 1,
+                    "NonVoters": 0,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 4.16666666666667
+                },
+                {
+                    "Name": "Sport, Ex and Rehab Sciences",
+                    "Voters": 1,
+                    "NonVoters": 0,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 4.16666666666667
                 }
             ]
         },
@@ -139,13 +396,40 @@
             "Name": "College",
             "Items": [
                 {
-                    "Name": "All other values",
-                    "Voters": 0,
+                    "Name": "College of Arts and Law",
+                    "Voters": 5,
+                    "NonVoters": 4,
+                    "Eligible": 9,
+                    "IsOtherItem": false,
+                    "Turnout": 55.5555555555556,
+                    "RelativeTurnout": 20.8333333333333
+                },
+                {
+                    "Name": "College of Engineering and Physical Sciences",
+                    "Voters": 4,
+                    "NonVoters": 4,
+                    "Eligible": 8,
+                    "IsOtherItem": false,
+                    "Turnout": 50.0,
+                    "RelativeTurnout": 16.6666666666667
+                },
+                {
+                    "Name": "College of Life and Environmental Sciences",
+                    "Voters": 2,
                     "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
-                    "Turnout": 0.0,
-                    "RelativeTurnout": 0.0
+                    "Eligible": 2,
+                    "IsOtherItem": false,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 8.33333333333333
+                },
+                {
+                    "Name": "College of Social Sciences",
+                    "Voters": 2,
+                    "NonVoters": 3,
+                    "Eligible": 5,
+                    "IsOtherItem": false,
+                    "Turnout": 40.0,
+                    "RelativeTurnout": 8.33333333333333
                 }
             ]
         },
@@ -154,15 +438,29 @@
             "Items": [
                 {
                     "Name": "All other values",
-                    "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
+                    "Voters": 13,
+                    "NonVoters": 11,
+                    "Eligible": 24,
                     "IsOtherItem": true,
-                    "Turnout": 0.0,
-                    "RelativeTurnout": 0.0
+                    "Turnout": 54.1666666666667,
+                    "RelativeTurnout": 54.1666666666667
+                }
+            ]
+        },
+        {
+            "Name": "Study Location",
+            "Items": [
+                {
+                    "Name": "Birmingham",
+                    "Voters": 13,
+                    "NonVoters": 11,
+                    "Eligible": 24,
+                    "IsOtherItem": false,
+                    "Turnout": 54.1666666666667,
+                    "RelativeTurnout": 54.1666666666667
                 }
             ]
         }
     ],
-    "Turnout": 0.0
+    "Turnout": 54.1666666666667
 }

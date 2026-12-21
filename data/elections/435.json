@@ -12,7 +12,7 @@
     "PostCount": 11,
     "CandidateCount": 13,
     "IndividualCandidateCount": 11,
-    "DateGenerated": "2026-05-15T20:03:21.1174283+01:00",
+    "DateGenerated": "2026-12-21T20:07:56.5074775+00:00",
     "Groups": [
         {
             "Name": "Age range",
@@ -750,6 +750,38 @@
                     "IsOtherItem": true,
                     "Turnout": 24.6153846153846,
                     "RelativeTurnout": 24.6153846153846
+                }
+            ]
+        },
+        {
+            "Name": "Study Location",
+            "Items": [
+                {
+                    "Name": "Birmingham",
+                    "Voters": 48,
+                    "NonVoters": 144,
+                    "Eligible": 192,
+                    "IsOtherItem": false,
+                    "Turnout": 25.0,
+                    "RelativeTurnout": 24.6153846153846
+                },
+                {
+                    "Name": "Distance Education",
+                    "Voters": 0,
+                    "NonVoters": 2,
+                    "Eligible": 2,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Totally Taught Abroad",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
                 }
             ]
         }

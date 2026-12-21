@@ -5,24 +5,24 @@
         "Id": 13463,
         "Name": "Beat"
     },
-    "Eligible": 0,
+    "Eligible": 1,
     "Voters": 0,
-    "NonVoters": 0,
+    "NonVoters": 1,
     "Votes": 0,
     "PostCount": 3,
     "CandidateCount": 0,
     "IndividualCandidateCount": 0,
-    "DateGenerated": "2026-05-15T20:09:20.0623528+01:00",
+    "DateGenerated": "2026-12-21T20:13:49.186049+00:00",
     "Groups": [
         {
             "Name": "Age range",
             "Items": [
                 {
-                    "Name": "All other values",
+                    "Name": "18 - 21",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
                 }
@@ -32,11 +32,11 @@
             "Name": "Data source",
             "Items": [
                 {
-                    "Name": "All other values",
+                    "Name": "FILE",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
                 }
@@ -48,8 +48,8 @@
                 {
                     "Name": "All other values",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
                     "IsOtherItem": true,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
@@ -60,11 +60,11 @@
             "Name": "Mode of study",
             "Items": [
                 {
-                    "Name": "All other values",
+                    "Name": "Full-time",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
                 },
@@ -97,11 +97,11 @@
             "Name": "Sex",
             "Items": [
                 {
-                    "Name": "All other values",
+                    "Name": "F",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
                 }
@@ -111,11 +111,25 @@
             "Name": "Student type",
             "Items": [
                 {
-                    "Name": "All other values",
+                    "Name": "Undergraduate",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                }
+            ]
+        },
+        {
+            "Name": "Year of study",
+            "Items": [
+                {
+                    "Name": "2nd year",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
                 }
@@ -125,11 +139,11 @@
             "Name": "Department",
             "Items": [
                 {
-                    "Name": "All other values",
+                    "Name": "School of Psychology",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
                 }
@@ -139,11 +153,11 @@
             "Name": "College",
             "Items": [
                 {
-                    "Name": "All other values",
+                    "Name": "College of Life and Environmental Sciences",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
                 }
@@ -155,9 +169,23 @@
                 {
                     "Name": "All other values",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
                     "IsOtherItem": true,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                }
+            ]
+        },
+        {
+            "Name": "Study Location",
+            "Items": [
+                {
+                    "Name": "Birmingham",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
                 }

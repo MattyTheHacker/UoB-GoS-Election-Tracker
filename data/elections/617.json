@@ -1,18 +1,18 @@
 {
     "Id": 617,
-    "Title": "Test Student Group May Election 2026",
+    "Title": "Test Student Group Election 2026",
     "Organisation": {
         "Id": 42029,
         "Name": "Test Student Group"
     },
-    "Eligible": 9,
+    "Eligible": 10,
     "Voters": 0,
-    "NonVoters": 9,
+    "NonVoters": 10,
     "Votes": 0,
     "PostCount": 1,
     "CandidateCount": 0,
     "IndividualCandidateCount": 0,
-    "DateGenerated": "2026-05-15T20:08:50.7821235+01:00",
+    "DateGenerated": "2026-12-21T20:13:10.3900429+00:00",
     "Groups": [
         {
             "Name": "Age range",
@@ -20,8 +20,8 @@
                 {
                     "Name": "All other values",
                     "Voters": 0,
-                    "NonVoters": 9,
-                    "Eligible": 9,
+                    "NonVoters": 10,
+                    "Eligible": 10,
                     "IsOtherItem": true,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
@@ -34,8 +34,8 @@
                 {
                     "Name": "All other values",
                     "Voters": 0,
-                    "NonVoters": 9,
-                    "Eligible": 9,
+                    "NonVoters": 10,
+                    "Eligible": 10,
                     "IsOtherItem": true,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
@@ -48,8 +48,8 @@
                 {
                     "Name": "All other values",
                     "Voters": 0,
-                    "NonVoters": 9,
-                    "Eligible": 9,
+                    "NonVoters": 10,
+                    "Eligible": 10,
                     "IsOtherItem": true,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
@@ -62,8 +62,8 @@
                 {
                     "Name": "All other values",
                     "Voters": 0,
-                    "NonVoters": 9,
-                    "Eligible": 9,
+                    "NonVoters": 10,
+                    "Eligible": 10,
                     "IsOtherItem": true,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
@@ -99,8 +99,8 @@
                 {
                     "Name": "All other values",
                     "Voters": 0,
-                    "NonVoters": 9,
-                    "Eligible": 9,
+                    "NonVoters": 10,
+                    "Eligible": 10,
                     "IsOtherItem": true,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
@@ -113,8 +113,8 @@
                 {
                     "Name": "All other values",
                     "Voters": 0,
-                    "NonVoters": 9,
-                    "Eligible": 9,
+                    "NonVoters": 10,
+                    "Eligible": 10,
                     "IsOtherItem": true,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
@@ -127,8 +127,8 @@
                 {
                     "Name": "All other values",
                     "Voters": 0,
-                    "NonVoters": 9,
-                    "Eligible": 9,
+                    "NonVoters": 10,
+                    "Eligible": 10,
                     "IsOtherItem": true,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
@@ -141,8 +141,8 @@
                 {
                     "Name": "All other values",
                     "Voters": 0,
-                    "NonVoters": 9,
-                    "Eligible": 9,
+                    "NonVoters": 10,
+                    "Eligible": 10,
                     "IsOtherItem": true,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
@@ -155,8 +155,22 @@
                 {
                     "Name": "All other values",
                     "Voters": 0,
-                    "NonVoters": 9,
-                    "Eligible": 9,
+                    "NonVoters": 10,
+                    "Eligible": 10,
+                    "IsOtherItem": true,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                }
+            ]
+        },
+        {
+            "Name": "Study Location",
+            "Items": [
+                {
+                    "Name": "All other values",
+                    "Voters": 0,
+                    "NonVoters": 10,
+                    "Eligible": 10,
                     "IsOtherItem": true,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0

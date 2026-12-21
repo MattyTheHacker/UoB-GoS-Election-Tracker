@@ -5,26 +5,26 @@
         "Id": 6091,
         "Name": "Ahmadiyya Muslim"
     },
-    "Eligible": 0,
-    "Voters": 0,
-    "NonVoters": 0,
-    "Votes": 0,
+    "Eligible": 6,
+    "Voters": 3,
+    "NonVoters": 3,
+    "Votes": 9,
     "PostCount": 3,
-    "CandidateCount": 0,
-    "IndividualCandidateCount": 0,
-    "DateGenerated": "2026-05-15T20:09:21.9723628+01:00",
+    "CandidateCount": 3,
+    "IndividualCandidateCount": 3,
+    "DateGenerated": "2026-12-21T20:13:51.6750662+00:00",
     "Groups": [
         {
             "Name": "Age range",
             "Items": [
                 {
-                    "Name": "All other values",
-                    "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
-                    "Turnout": 0.0,
-                    "RelativeTurnout": 0.0
+                    "Name": "18 - 21",
+                    "Voters": 3,
+                    "NonVoters": 3,
+                    "Eligible": 6,
+                    "IsOtherItem": false,
+                    "Turnout": 50.0,
+                    "RelativeTurnout": 50.0
                 }
             ]
         },
@@ -32,13 +32,13 @@
             "Name": "Data source",
             "Items": [
                 {
-                    "Name": "All other values",
-                    "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
-                    "Turnout": 0.0,
-                    "RelativeTurnout": 0.0
+                    "Name": "FILE",
+                    "Voters": 3,
+                    "NonVoters": 3,
+                    "Eligible": 6,
+                    "IsOtherItem": false,
+                    "Turnout": 50.0,
+                    "RelativeTurnout": 50.0
                 }
             ]
         },
@@ -47,12 +47,12 @@
             "Items": [
                 {
                     "Name": "All other values",
-                    "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
+                    "Voters": 3,
+                    "NonVoters": 3,
+                    "Eligible": 6,
                     "IsOtherItem": true,
-                    "Turnout": 0.0,
-                    "RelativeTurnout": 0.0
+                    "Turnout": 50.0,
+                    "RelativeTurnout": 50.0
                 }
             ]
         },
@@ -60,13 +60,13 @@
             "Name": "Mode of study",
             "Items": [
                 {
-                    "Name": "All other values",
-                    "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
-                    "Turnout": 0.0,
-                    "RelativeTurnout": 0.0
+                    "Name": "Full-time",
+                    "Voters": 3,
+                    "NonVoters": 3,
+                    "Eligible": 6,
+                    "IsOtherItem": false,
+                    "Turnout": 50.0,
+                    "RelativeTurnout": 50.0
                 },
                 {
                     "Name": "Writing-up - previously full-time.",
@@ -97,13 +97,22 @@
             "Name": "Sex",
             "Items": [
                 {
-                    "Name": "All other values",
-                    "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
-                    "Turnout": 0.0,
-                    "RelativeTurnout": 0.0
+                    "Name": "F",
+                    "Voters": 1,
+                    "NonVoters": 1,
+                    "Eligible": 2,
+                    "IsOtherItem": false,
+                    "Turnout": 50.0,
+                    "RelativeTurnout": 16.6666666666667
+                },
+                {
+                    "Name": "M",
+                    "Voters": 2,
+                    "NonVoters": 2,
+                    "Eligible": 4,
+                    "IsOtherItem": false,
+                    "Turnout": 50.0,
+                    "RelativeTurnout": 33.3333333333333
                 }
             ]
         },
@@ -111,13 +120,54 @@
             "Name": "Student type",
             "Items": [
                 {
-                    "Name": "All other values",
+                    "Name": "Undergraduate",
+                    "Voters": 3,
+                    "NonVoters": 3,
+                    "Eligible": 6,
+                    "IsOtherItem": false,
+                    "Turnout": 50.0,
+                    "RelativeTurnout": 50.0
+                }
+            ]
+        },
+        {
+            "Name": "Year of study",
+            "Items": [
+                {
+                    "Name": "1st year",
+                    "Voters": 1,
+                    "NonVoters": 1,
+                    "Eligible": 2,
+                    "IsOtherItem": false,
+                    "Turnout": 50.0,
+                    "RelativeTurnout": 16.6666666666667
+                },
+                {
+                    "Name": "2nd year",
                     "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
+                    "NonVoters": 2,
+                    "Eligible": 2,
+                    "IsOtherItem": false,
                     "Turnout": 0.0,
                     "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "3rd year",
+                    "Voters": 1,
+                    "NonVoters": 0,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 16.6666666666667
+                },
+                {
+                    "Name": "4th year",
+                    "Voters": 1,
+                    "NonVoters": 0,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 16.6666666666667
                 }
             ]
         },
@@ -125,13 +175,31 @@
             "Name": "Department",
             "Items": [
                 {
-                    "Name": "All other values",
-                    "Voters": 0,
+                    "Name": "Birmingham Medical School",
+                    "Voters": 1,
+                    "NonVoters": 3,
+                    "Eligible": 4,
+                    "IsOtherItem": false,
+                    "Turnout": 25.0,
+                    "RelativeTurnout": 16.6666666666667
+                },
+                {
+                    "Name": "Mechanical Engineering",
+                    "Voters": 1,
                     "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
-                    "Turnout": 0.0,
-                    "RelativeTurnout": 0.0
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 16.6666666666667
+                },
+                {
+                    "Name": "Pharmacy",
+                    "Voters": 1,
+                    "NonVoters": 0,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 16.6666666666667
                 }
             ]
         },
@@ -139,13 +207,22 @@
             "Name": "College",
             "Items": [
                 {
-                    "Name": "All other values",
-                    "Voters": 0,
+                    "Name": "College of Engineering and Physical Sciences",
+                    "Voters": 1,
                     "NonVoters": 0,
-                    "Eligible": 0,
-                    "IsOtherItem": true,
-                    "Turnout": 0.0,
-                    "RelativeTurnout": 0.0
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 16.6666666666667
+                },
+                {
+                    "Name": "College of Medicine and Health",
+                    "Voters": 2,
+                    "NonVoters": 3,
+                    "Eligible": 5,
+                    "IsOtherItem": false,
+                    "Turnout": 40.0,
+                    "RelativeTurnout": 33.3333333333333
                 }
             ]
         },
@@ -154,15 +231,29 @@
             "Items": [
                 {
                     "Name": "All other values",
-                    "Voters": 0,
-                    "NonVoters": 0,
-                    "Eligible": 0,
+                    "Voters": 3,
+                    "NonVoters": 3,
+                    "Eligible": 6,
                     "IsOtherItem": true,
-                    "Turnout": 0.0,
-                    "RelativeTurnout": 0.0
+                    "Turnout": 50.0,
+                    "RelativeTurnout": 50.0
+                }
+            ]
+        },
+        {
+            "Name": "Study Location",
+            "Items": [
+                {
+                    "Name": "Birmingham",
+                    "Voters": 3,
+                    "NonVoters": 3,
+                    "Eligible": 6,
+                    "IsOtherItem": false,
+                    "Turnout": 50.0,
+                    "RelativeTurnout": 50.0
                 }
             ]
         }
     ],
-    "Turnout": 0.0
+    "Turnout": 50.0
 }

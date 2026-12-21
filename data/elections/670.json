@@ -12,7 +12,7 @@
     "PostCount": 6,
     "CandidateCount": 9,
     "IndividualCandidateCount": 6,
-    "DateGenerated": "2026-05-15T20:09:06.6722481+01:00",
+    "DateGenerated": "2026-12-21T20:13:30.3022088+00:00",
     "Groups": [
         {
             "Name": "Age range",
@@ -586,6 +586,20 @@
                     "NonVoters": 25,
                     "Eligible": 36,
                     "IsOtherItem": true,
+                    "Turnout": 30.5555555555556,
+                    "RelativeTurnout": 30.5555555555556
+                }
+            ]
+        },
+        {
+            "Name": "Study Location",
+            "Items": [
+                {
+                    "Name": "Birmingham",
+                    "Voters": 11,
+                    "NonVoters": 25,
+                    "Eligible": 36,
+                    "IsOtherItem": false,
                     "Turnout": 30.5555555555556,
                     "RelativeTurnout": 30.5555555555556
                 }

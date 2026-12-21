@@ -12,7 +12,7 @@
     "PostCount": 947,
     "CandidateCount": 746,
     "IndividualCandidateCount": 516,
-    "DateGenerated": "2026-05-15T19:55:00.99157+01:00",
+    "DateGenerated": "2026-12-21T20:01:16.8494457+00:00",
     "Groups": [
         {
             "Name": "Age range",
@@ -973,6 +973,47 @@
                     "NonVoters": 0,
                     "Eligible": 2078,
                     "IsOtherItem": true,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 0.0
+                }
+            ]
+        },
+        {
+            "Name": "Study Location",
+            "Items": [
+                {
+                    "Name": "All other values",
+                    "Voters": 3,
+                    "NonVoters": 0,
+                    "Eligible": 3,
+                    "IsOtherItem": true,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Birmingham",
+                    "Voters": 2073,
+                    "NonVoters": 0,
+                    "Eligible": 2073,
+                    "IsOtherItem": false,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Distance Education",
+                    "Voters": 1,
+                    "NonVoters": 0,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Dubai",
+                    "Voters": 1,
+                    "NonVoters": 0,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
                     "Turnout": 100.0,
                     "RelativeTurnout": 0.0
                 }

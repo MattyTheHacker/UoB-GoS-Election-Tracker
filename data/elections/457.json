@@ -3,7 +3,7 @@
     "Title": "Live Art May Election 2025",
     "Organisation": {
         "Id": 22700,
-        "Name": "Live Art Society"
+        "Name": "Live Art Theatre"
     },
     "Eligible": 17,
     "Voters": 7,
@@ -12,7 +12,7 @@
     "PostCount": 6,
     "CandidateCount": 4,
     "IndividualCandidateCount": 4,
-    "DateGenerated": "2026-05-15T20:03:26.732475+01:00",
+    "DateGenerated": "2026-12-21T20:08:06.8363318+00:00",
     "Groups": [
         {
             "Name": "Age range",
@@ -343,6 +343,20 @@
                     "NonVoters": 10,
                     "Eligible": 17,
                     "IsOtherItem": true,
+                    "Turnout": 41.1764705882353,
+                    "RelativeTurnout": 41.1764705882353
+                }
+            ]
+        },
+        {
+            "Name": "Study Location",
+            "Items": [
+                {
+                    "Name": "Birmingham",
+                    "Voters": 7,
+                    "NonVoters": 10,
+                    "Eligible": 17,
+                    "IsOtherItem": false,
                     "Turnout": 41.1764705882353,
                     "RelativeTurnout": 41.1764705882353
                 }

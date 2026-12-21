@@ -12,7 +12,7 @@
     "PostCount": 4,
     "CandidateCount": 23,
     "IndividualCandidateCount": 23,
-    "DateGenerated": "2026-05-15T20:05:31.9944939+01:00",
+    "DateGenerated": "2026-12-21T20:10:09.5588987+00:00",
     "Groups": [
         {
             "Name": "Age range",
@@ -568,6 +568,20 @@
                     "NonVoters": 1602,
                     "Eligible": 2627,
                     "IsOtherItem": true,
+                    "Turnout": 39.0178911305672,
+                    "RelativeTurnout": 39.0178911305672
+                }
+            ]
+        },
+        {
+            "Name": "Study Location",
+            "Items": [
+                {
+                    "Name": "Dubai",
+                    "Voters": 1025,
+                    "NonVoters": 1602,
+                    "Eligible": 2627,
+                    "IsOtherItem": false,
                     "Turnout": 39.0178911305672,
                     "RelativeTurnout": 39.0178911305672
                 }

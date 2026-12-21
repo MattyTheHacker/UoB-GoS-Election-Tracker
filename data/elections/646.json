@@ -3,7 +3,7 @@
     "Title": "Urban Planning Society April Election 2026",
     "Organisation": {
         "Id": 11898,
-        "Name": "Planning"
+        "Name": "Urban Planning"
     },
     "Eligible": 48,
     "Voters": 13,
@@ -12,7 +12,7 @@
     "PostCount": 5,
     "CandidateCount": 5,
     "IndividualCandidateCount": 5,
-    "DateGenerated": "2026-05-15T20:08:59.1221855+01:00",
+    "DateGenerated": "2026-12-21T20:13:21.1321325+00:00",
     "Groups": [
         {
             "Name": "Age range",
@@ -352,6 +352,20 @@
                     "NonVoters": 35,
                     "Eligible": 48,
                     "IsOtherItem": true,
+                    "Turnout": 27.0833333333333,
+                    "RelativeTurnout": 27.0833333333333
+                }
+            ]
+        },
+        {
+            "Name": "Study Location",
+            "Items": [
+                {
+                    "Name": "Birmingham",
+                    "Voters": 13,
+                    "NonVoters": 35,
+                    "Eligible": 48,
+                    "IsOtherItem": false,
                     "Turnout": 27.0833333333333,
                     "RelativeTurnout": 27.0833333333333
                 }

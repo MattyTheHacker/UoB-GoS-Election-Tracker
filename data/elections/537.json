@@ -3,7 +3,7 @@
     "Title": "Planning Society May Elections 2025",
     "Organisation": {
         "Id": 11898,
-        "Name": "Planning"
+        "Name": "Urban Planning"
     },
     "Eligible": 38,
     "Voters": 1,
@@ -12,7 +12,7 @@
     "PostCount": 1,
     "CandidateCount": 1,
     "IndividualCandidateCount": 1,
-    "DateGenerated": "2026-05-15T20:03:46.6726272+01:00",
+    "DateGenerated": "2026-12-21T20:08:33.9848057+00:00",
     "Groups": [
         {
             "Name": "Age range",
@@ -262,6 +262,20 @@
                     "NonVoters": 37,
                     "Eligible": 38,
                     "IsOtherItem": true,
+                    "Turnout": 2.63157894736842,
+                    "RelativeTurnout": 2.63157894736842
+                }
+            ]
+        },
+        {
+            "Name": "Study Location",
+            "Items": [
+                {
+                    "Name": "Birmingham",
+                    "Voters": 1,
+                    "NonVoters": 37,
+                    "Eligible": 38,
+                    "IsOtherItem": false,
                     "Turnout": 2.63157894736842,
                     "RelativeTurnout": 2.63157894736842
                 }

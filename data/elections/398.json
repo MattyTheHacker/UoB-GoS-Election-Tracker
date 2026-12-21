@@ -12,7 +12,7 @@
     "PostCount": 1,
     "CandidateCount": 1,
     "IndividualCandidateCount": 1,
-    "DateGenerated": "2026-05-15T20:03:09.0423335+01:00",
+    "DateGenerated": "2026-12-21T20:07:37.7186448+00:00",
     "Groups": [
         {
             "Name": "Age range",
@@ -151,6 +151,20 @@
         },
         {
             "Name": "Course Code",
+            "Items": [
+                {
+                    "Name": "All other values",
+                    "Voters": 1,
+                    "NonVoters": 10,
+                    "Eligible": 11,
+                    "IsOtherItem": true,
+                    "Turnout": 9.09090909090909,
+                    "RelativeTurnout": 9.09090909090909
+                }
+            ]
+        },
+        {
+            "Name": "Study Location",
             "Items": [
                 {
                     "Name": "All other values",

@@ -12,7 +12,7 @@
     "PostCount": 5,
     "CandidateCount": 35,
     "IndividualCandidateCount": 28,
-    "DateGenerated": "2026-05-15T20:06:17.7802834+01:00",
+    "DateGenerated": "2026-12-21T20:10:54.0463137+00:00",
     "Groups": [
         {
             "Name": "Age range",
@@ -984,6 +984,65 @@
                     "IsOtherItem": true,
                     "Turnout": 49.3031358885017,
                     "RelativeTurnout": 50.0
+                }
+            ]
+        },
+        {
+            "Name": "Study Location",
+            "Items": [
+                {
+                    "Name": "All other values",
+                    "Voters": 1,
+                    "NonVoters": 3,
+                    "Eligible": 4,
+                    "IsOtherItem": true,
+                    "Turnout": 25.0,
+                    "RelativeTurnout": 0.176678445229682
+                },
+                {
+                    "Name": "Birmingham",
+                    "Voters": 279,
+                    "NonVoters": 282,
+                    "Eligible": 561,
+                    "IsOtherItem": false,
+                    "Turnout": 49.7326203208556,
+                    "RelativeTurnout": 49.2932862190813
+                },
+                {
+                    "Name": "Distance Education",
+                    "Voters": 2,
+                    "NonVoters": 4,
+                    "Eligible": 6,
+                    "IsOtherItem": false,
+                    "Turnout": 33.3333333333333,
+                    "RelativeTurnout": 0.353356890459364
+                },
+                {
+                    "Name": "Joint Institutions",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Totally Taught Abroad",
+                    "Voters": 1,
+                    "NonVoters": 0,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 100.0,
+                    "RelativeTurnout": 0.176678445229682
+                },
+                {
+                    "Name": "Validated",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
                 }
             ]
         }
