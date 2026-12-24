@@ -1,0 +1,1258 @@
+{
+    "Id": 383,
+    "Title": "Officer Bye-Election December 2024",
+    "Organisation": {
+        "Id": 6013,
+        "Name": "University of Birmingham Guild of Students"
+    },
+    "Eligible": 45740,
+    "Voters": 656,
+    "NonVoters": 45084,
+    "Votes": 656,
+    "PostCount": 2,
+    "CandidateCount": 8,
+    "IndividualCandidateCount": 8,
+    "DateGenerated": "2026-12-24T20:08:57.2414287+00:00",
+    "Groups": [
+        {
+            "Name": "Age range",
+            "Items": [
+                {
+                    "Name": "16 - 17",
+                    "Voters": 2,
+                    "NonVoters": 255,
+                    "Eligible": 257,
+                    "IsOtherItem": false,
+                    "Turnout": 0.778210116731518,
+                    "RelativeTurnout": 0.00437254044599912
+                },
+                {
+                    "Name": "18 - 21",
+                    "Voters": 421,
+                    "NonVoters": 23840,
+                    "Eligible": 24261,
+                    "IsOtherItem": false,
+                    "Turnout": 1.73529532995342,
+                    "RelativeTurnout": 0.920419763882816
+                },
+                {
+                    "Name": "22 - 25",
+                    "Voters": 164,
+                    "NonVoters": 11302,
+                    "Eligible": 11466,
+                    "IsOtherItem": false,
+                    "Turnout": 1.43031571603,
+                    "RelativeTurnout": 0.358548316571928
+                },
+                {
+                    "Name": "26 - 30",
+                    "Voters": 43,
+                    "NonVoters": 3830,
+                    "Eligible": 3873,
+                    "IsOtherItem": false,
+                    "Turnout": 1.11025045184611,
+                    "RelativeTurnout": 0.0940096195889812
+                },
+                {
+                    "Name": "All other values",
+                    "Voters": 0,
+                    "NonVoters": 9,
+                    "Eligible": 9,
+                    "IsOtherItem": true,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Over 30",
+                    "Voters": 26,
+                    "NonVoters": 5848,
+                    "Eligible": 5874,
+                    "IsOtherItem": false,
+                    "Turnout": 0.442628532516173,
+                    "RelativeTurnout": 0.0568430257979886
+                }
+            ]
+        },
+        {
+            "Name": "Data source",
+            "Items": [
+                {
+                    "Name": "FILE",
+                    "Voters": 656,
+                    "NonVoters": 45084,
+                    "Eligible": 45740,
+                    "IsOtherItem": false,
+                    "Turnout": 1.43419326628771,
+                    "RelativeTurnout": 1.43419326628771
+                }
+            ]
+        },
+        {
+            "Name": "Fees status",
+            "Items": [
+                {
+                    "Name": "All other values",
+                    "Voters": 656,
+                    "NonVoters": 45084,
+                    "Eligible": 45740,
+                    "IsOtherItem": true,
+                    "Turnout": 1.43419326628771,
+                    "RelativeTurnout": 1.43419326628771
+                }
+            ]
+        },
+        {
+            "Name": "Mode of study",
+            "Items": [
+                {
+                    "Name": "Full-time",
+                    "Voters": 655,
+                    "NonVoters": 39183,
+                    "Eligible": 39838,
+                    "IsOtherItem": false,
+                    "Turnout": 1.64415884331543,
+                    "RelativeTurnout": 1.43200699606471
+                },
+                {
+                    "Name": "Other full-time.",
+                    "Voters": 0,
+                    "NonVoters": 31,
+                    "Eligible": 31,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Part-time.",
+                    "Voters": 1,
+                    "NonVoters": 5870,
+                    "Eligible": 5871,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0170328734457503,
+                    "RelativeTurnout": 0.00218627022299956
+                },
+                {
+                    "Name": "Writing-up - previously full-time.",
+                    "Voters": 0,
+                    "NonVoters": 0,
+                    "Eligible": 0,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                }
+            ]
+        },
+        {
+            "Name": "Residency",
+            "Items": [
+                {
+                    "Name": "11 Pritchatts Road",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "3 Pritchatts Road",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "7 Pritchatts Road",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Aitken",
+                    "Voters": 0,
+                    "NonVoters": 13,
+                    "Eligible": 13,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Ashcroft",
+                    "Voters": 0,
+                    "NonVoters": 10,
+                    "Eligible": 10,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Bournbrook",
+                    "Voters": 0,
+                    "NonVoters": 11,
+                    "Eligible": 11,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Chamberlain",
+                    "Voters": 0,
+                    "NonVoters": 33,
+                    "Eligible": 33,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Elgar Court",
+                    "Voters": 0,
+                    "NonVoters": 14,
+                    "Eligible": 14,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Host - The Metalworks",
+                    "Voters": 0,
+                    "NonVoters": 17,
+                    "Eligible": 17,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Jarratt Hall",
+                    "Voters": 0,
+                    "NonVoters": 18,
+                    "Eligible": 18,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Liberty Court",
+                    "Voters": 0,
+                    "NonVoters": 9,
+                    "Eligible": 9,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Liberty Gardens",
+                    "Voters": 0,
+                    "NonVoters": 4,
+                    "Eligible": 4,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Liberty Park",
+                    "Voters": 0,
+                    "NonVoters": 25,
+                    "Eligible": 25,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Maple Bank",
+                    "Voters": 0,
+                    "NonVoters": 21,
+                    "Eligible": 21,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Mason",
+                    "Voters": 0,
+                    "NonVoters": 31,
+                    "Eligible": 31,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Oakley Court",
+                    "Voters": 0,
+                    "NonVoters": 16,
+                    "Eligible": 16,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Pritchatts House",
+                    "Voters": 0,
+                    "NonVoters": 8,
+                    "Eligible": 8,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Pritchatts Park Village",
+                    "Voters": 0,
+                    "NonVoters": 0,
+                    "Eligible": 0,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Shackleton",
+                    "Voters": 0,
+                    "NonVoters": 20,
+                    "Eligible": 20,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Tennis Court",
+                    "Voters": 1,
+                    "NonVoters": 42,
+                    "Eligible": 43,
+                    "IsOtherItem": false,
+                    "Turnout": 2.32558139534884,
+                    "RelativeTurnout": 0.00218627022299956
+                },
+                {
+                    "Name": "The Spinney",
+                    "Voters": 0,
+                    "NonVoters": 1,
+                    "Eligible": 1,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Unite - Battery Park",
+                    "Voters": 0,
+                    "NonVoters": 16,
+                    "Eligible": 16,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                }
+            ]
+        },
+        {
+            "Name": "Sex",
+            "Items": [
+                {
+                    "Name": "All other values",
+                    "Voters": 0,
+                    "NonVoters": 4,
+                    "Eligible": 4,
+                    "IsOtherItem": true,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "F",
+                    "Voters": 325,
+                    "NonVoters": 24755,
+                    "Eligible": 25080,
+                    "IsOtherItem": false,
+                    "Turnout": 1.29585326953748,
+                    "RelativeTurnout": 0.710537822474858
+                },
+                {
+                    "Name": "M",
+                    "Voters": 330,
+                    "NonVoters": 19555,
+                    "Eligible": 19885,
+                    "IsOtherItem": false,
+                    "Turnout": 1.65954236861956,
+                    "RelativeTurnout": 0.721469173589856
+                },
+                {
+                    "Name": "N",
+                    "Voters": 1,
+                    "NonVoters": 770,
+                    "Eligible": 771,
+                    "IsOtherItem": false,
+                    "Turnout": 0.12970168612192,
+                    "RelativeTurnout": 0.00218627022299956
+                }
+            ]
+        },
+        {
+            "Name": "Student type",
+            "Items": [
+                {
+                    "Name": "Postgraduate Research",
+                    "Voters": 21,
+                    "NonVoters": 4403,
+                    "Eligible": 4424,
+                    "IsOtherItem": false,
+                    "Turnout": 0.474683544303798,
+                    "RelativeTurnout": 0.0459116746829908
+                },
+                {
+                    "Name": "Postgraduate Taught",
+                    "Voters": 177,
+                    "NonVoters": 12542,
+                    "Eligible": 12719,
+                    "IsOtherItem": false,
+                    "Turnout": 1.39161883795896,
+                    "RelativeTurnout": 0.386969829470923
+                },
+                {
+                    "Name": "Undergraduate",
+                    "Voters": 458,
+                    "NonVoters": 28139,
+                    "Eligible": 28597,
+                    "IsOtherItem": false,
+                    "Turnout": 1.60156659789488,
+                    "RelativeTurnout": 1.0013117621338
+                }
+            ]
+        },
+        {
+            "Name": "Year of study",
+            "Items": [
+                {
+                    "Name": "1st year",
+                    "Voters": 353,
+                    "NonVoters": 21527,
+                    "Eligible": 21880,
+                    "IsOtherItem": false,
+                    "Turnout": 1.61334552102377,
+                    "RelativeTurnout": 0.771753388718846
+                },
+                {
+                    "Name": "2nd year",
+                    "Voters": 139,
+                    "NonVoters": 10320,
+                    "Eligible": 10459,
+                    "IsOtherItem": false,
+                    "Turnout": 1.32899894827421,
+                    "RelativeTurnout": 0.303891560996939
+                },
+                {
+                    "Name": "3rd year",
+                    "Voters": 111,
+                    "NonVoters": 8400,
+                    "Eligible": 8511,
+                    "IsOtherItem": false,
+                    "Turnout": 1.3041945717307,
+                    "RelativeTurnout": 0.242675994752951
+                },
+                {
+                    "Name": "4th year",
+                    "Voters": 37,
+                    "NonVoters": 3009,
+                    "Eligible": 3046,
+                    "IsOtherItem": false,
+                    "Turnout": 1.21470781352594,
+                    "RelativeTurnout": 0.0808919982509838
+                },
+                {
+                    "Name": "5th year +",
+                    "Voters": 13,
+                    "NonVoters": 1142,
+                    "Eligible": 1155,
+                    "IsOtherItem": false,
+                    "Turnout": 1.12554112554113,
+                    "RelativeTurnout": 0.0284215128989943
+                },
+                {
+                    "Name": "Foundation year",
+                    "Voters": 3,
+                    "NonVoters": 686,
+                    "Eligible": 689,
+                    "IsOtherItem": false,
+                    "Turnout": 0.435413642960813,
+                    "RelativeTurnout": 0.00655881066899869
+                }
+            ]
+        },
+        {
+            "Name": "Department",
+            "Items": [
+                {
+                    "Name": "Academic Services",
+                    "Voters": 2,
+                    "NonVoters": 3,
+                    "Eligible": 5,
+                    "IsOtherItem": false,
+                    "Turnout": 40.0,
+                    "RelativeTurnout": 0.00437254044599912
+                },
+                {
+                    "Name": "Accounting",
+                    "Voters": 12,
+                    "NonVoters": 1124,
+                    "Eligible": 1136,
+                    "IsOtherItem": false,
+                    "Turnout": 1.05633802816901,
+                    "RelativeTurnout": 0.0262352426759948
+                },
+                {
+                    "Name": "African Studies & Anthropology",
+                    "Voters": 0,
+                    "NonVoters": 102,
+                    "Eligible": 102,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "All other values",
+                    "Voters": 8,
+                    "NonVoters": 1025,
+                    "Eligible": 1033,
+                    "IsOtherItem": true,
+                    "Turnout": 0.774443368828654,
+                    "RelativeTurnout": 0.0174901617839965
+                },
+                {
+                    "Name": "Applied Health Sciences",
+                    "Voters": 0,
+                    "NonVoters": 272,
+                    "Eligible": 272,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Art Hist, Cur and Vis Studies",
+                    "Voters": 0,
+                    "NonVoters": 146,
+                    "Eligible": 146,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Bhm Clinical Trial Unit (BCTU)",
+                    "Voters": 0,
+                    "NonVoters": 13,
+                    "Eligible": 13,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Biomedical Sciences",
+                    "Voters": 3,
+                    "NonVoters": 747,
+                    "Eligible": 750,
+                    "IsOtherItem": false,
+                    "Turnout": 0.4,
+                    "RelativeTurnout": 0.00655881066899869
+                },
+                {
+                    "Name": "Birmingham Business School",
+                    "Voters": 39,
+                    "NonVoters": 365,
+                    "Eligible": 404,
+                    "IsOtherItem": false,
+                    "Turnout": 9.65346534653466,
+                    "RelativeTurnout": 0.085264538696983
+                },
+                {
+                    "Name": "Birmingham International Acad",
+                    "Voters": 2,
+                    "NonVoters": 655,
+                    "Eligible": 657,
+                    "IsOtherItem": false,
+                    "Turnout": 0.30441400304414,
+                    "RelativeTurnout": 0.00437254044599912
+                },
+                {
+                    "Name": "Birmingham Leadership Inst",
+                    "Voters": 0,
+                    "NonVoters": 27,
+                    "Eligible": 27,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Birmingham Medical School",
+                    "Voters": 88,
+                    "NonVoters": 2241,
+                    "Eligible": 2329,
+                    "IsOtherItem": false,
+                    "Turnout": 3.77844568484328,
+                    "RelativeTurnout": 0.192391779623962
+                },
+                {
+                    "Name": "Byzantine, Ottoman, Greek Stud",
+                    "Voters": 0,
+                    "NonVoters": 5,
+                    "Eligible": 5,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "CAL - College Hub",
+                    "Voters": 0,
+                    "NonVoters": 3,
+                    "Eligible": 3,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Chemical Engineering",
+                    "Voters": 14,
+                    "NonVoters": 1007,
+                    "Eligible": 1021,
+                    "IsOtherItem": false,
+                    "Turnout": 1.37120470127326,
+                    "RelativeTurnout": 0.0306077831219939
+                },
+                {
+                    "Name": "Chemistry",
+                    "Voters": 7,
+                    "NonVoters": 637,
+                    "Eligible": 644,
+                    "IsOtherItem": false,
+                    "Turnout": 1.08695652173913,
+                    "RelativeTurnout": 0.0153038915609969
+                },
+                {
+                    "Name": "Civil Engineering",
+                    "Voters": 16,
+                    "NonVoters": 741,
+                    "Eligible": 757,
+                    "IsOtherItem": false,
+                    "Turnout": 2.11360634081902,
+                    "RelativeTurnout": 0.034980323567993
+                },
+                {
+                    "Name": "Classics, AH and Archaeology",
+                    "Voters": 2,
+                    "NonVoters": 260,
+                    "Eligible": 262,
+                    "IsOtherItem": false,
+                    "Turnout": 0.763358778625954,
+                    "RelativeTurnout": 0.00437254044599912
+                },
+                {
+                    "Name": "Computer Science",
+                    "Voters": 54,
+                    "NonVoters": 2591,
+                    "Eligible": 2645,
+                    "IsOtherItem": false,
+                    "Turnout": 2.04158790170132,
+                    "RelativeTurnout": 0.118058592041976
+                },
+                {
+                    "Name": "COS - College Hub",
+                    "Voters": 0,
+                    "NonVoters": 5,
+                    "Eligible": 5,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Dental Hygiene and Therapy",
+                    "Voters": 1,
+                    "NonVoters": 77,
+                    "Eligible": 78,
+                    "IsOtherItem": false,
+                    "Turnout": 1.28205128205128,
+                    "RelativeTurnout": 0.00218627022299956
+                },
+                {
+                    "Name": "Dentistry",
+                    "Voters": 6,
+                    "NonVoters": 464,
+                    "Eligible": 470,
+                    "IsOtherItem": false,
+                    "Turnout": 1.27659574468085,
+                    "RelativeTurnout": 0.0131176213379974
+                },
+                {
+                    "Name": "Disab, Inclusion & Spec Needs",
+                    "Voters": 0,
+                    "NonVoters": 647,
+                    "Eligible": 647,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Drama and Theatre Arts",
+                    "Voters": 1,
+                    "NonVoters": 108,
+                    "Eligible": 109,
+                    "IsOtherItem": false,
+                    "Turnout": 0.91743119266055,
+                    "RelativeTurnout": 0.00218627022299956
+                },
+                {
+                    "Name": "Earth and Environ Sciences",
+                    "Voters": 7,
+                    "NonVoters": 523,
+                    "Eligible": 530,
+                    "IsOtherItem": false,
+                    "Turnout": 1.32075471698113,
+                    "RelativeTurnout": 0.0153038915609969
+                },
+                {
+                    "Name": "Economics",
+                    "Voters": 21,
+                    "NonVoters": 1480,
+                    "Eligible": 1501,
+                    "IsOtherItem": false,
+                    "Turnout": 1.39906728847435,
+                    "RelativeTurnout": 0.0459116746829908
+                },
+                {
+                    "Name": "Education & Social Justice",
+                    "Voters": 9,
+                    "NonVoters": 760,
+                    "Eligible": 769,
+                    "IsOtherItem": false,
+                    "Turnout": 1.1703511053316,
+                    "RelativeTurnout": 0.0196764320069961
+                },
+                {
+                    "Name": "Elec, Elec & Sys Engineering",
+                    "Voters": 14,
+                    "NonVoters": 916,
+                    "Eligible": 930,
+                    "IsOtherItem": false,
+                    "Turnout": 1.50537634408602,
+                    "RelativeTurnout": 0.0306077831219939
+                },
+                {
+                    "Name": "Engineering",
+                    "Voters": 1,
+                    "NonVoters": 28,
+                    "Eligible": 29,
+                    "IsOtherItem": false,
+                    "Turnout": 3.44827586206896,
+                    "RelativeTurnout": 0.00218627022299956
+                },
+                {
+                    "Name": "English Literature",
+                    "Voters": 14,
+                    "NonVoters": 551,
+                    "Eligible": 565,
+                    "IsOtherItem": false,
+                    "Turnout": 2.47787610619469,
+                    "RelativeTurnout": 0.0306077831219939
+                },
+                {
+                    "Name": "EPS - College Hub",
+                    "Voters": 1,
+                    "NonVoters": 55,
+                    "Eligible": 56,
+                    "IsOtherItem": false,
+                    "Turnout": 1.78571428571429,
+                    "RelativeTurnout": 0.00218627022299956
+                },
+                {
+                    "Name": "Film and Creative Writing",
+                    "Voters": 17,
+                    "NonVoters": 355,
+                    "Eligible": 372,
+                    "IsOtherItem": false,
+                    "Turnout": 4.56989247311828,
+                    "RelativeTurnout": 0.0371665937909926
+                },
+                {
+                    "Name": "Finance",
+                    "Voters": 5,
+                    "NonVoters": 210,
+                    "Eligible": 215,
+                    "IsOtherItem": false,
+                    "Turnout": 2.32558139534884,
+                    "RelativeTurnout": 0.0109313511149978
+                },
+                {
+                    "Name": "Geography",
+                    "Voters": 5,
+                    "NonVoters": 809,
+                    "Eligible": 814,
+                    "IsOtherItem": false,
+                    "Turnout": 0.614250614250614,
+                    "RelativeTurnout": 0.0109313511149978
+                },
+                {
+                    "Name": "Golf Studies",
+                    "Voters": 0,
+                    "NonVoters": 700,
+                    "Eligible": 700,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Health Services Management Cen",
+                    "Voters": 3,
+                    "NonVoters": 526,
+                    "Eligible": 529,
+                    "IsOtherItem": false,
+                    "Turnout": 0.56710775047259,
+                    "RelativeTurnout": 0.00655881066899869
+                },
+                {
+                    "Name": "History",
+                    "Voters": 6,
+                    "NonVoters": 792,
+                    "Eligible": 798,
+                    "IsOtherItem": false,
+                    "Turnout": 0.75187969924812,
+                    "RelativeTurnout": 0.0131176213379974
+                },
+                {
+                    "Name": "Inst of Cancer / Genomic Sci",
+                    "Voters": 1,
+                    "NonVoters": 315,
+                    "Eligible": 316,
+                    "IsOtherItem": false,
+                    "Turnout": 0.316455696202532,
+                    "RelativeTurnout": 0.00218627022299956
+                },
+                {
+                    "Name": "Inst of Card Sciences",
+                    "Voters": 0,
+                    "NonVoters": 46,
+                    "Eligible": 46,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Inst of Immunol + Immunoth",
+                    "Voters": 0,
+                    "NonVoters": 92,
+                    "Eligible": 92,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Inst of Inflammation / Ageing",
+                    "Voters": 0,
+                    "NonVoters": 88,
+                    "Eligible": 88,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "International Development",
+                    "Voters": 7,
+                    "NonVoters": 612,
+                    "Eligible": 619,
+                    "IsOtherItem": false,
+                    "Turnout": 1.13085621970921,
+                    "RelativeTurnout": 0.0153038915609969
+                },
+                {
+                    "Name": "Law",
+                    "Voters": 63,
+                    "NonVoters": 2055,
+                    "Eligible": 2118,
+                    "IsOtherItem": false,
+                    "Turnout": 2.97450424929178,
+                    "RelativeTurnout": 0.137735024048972
+                },
+                {
+                    "Name": "Management",
+                    "Voters": 46,
+                    "NonVoters": 2787,
+                    "Eligible": 2833,
+                    "IsOtherItem": false,
+                    "Turnout": 1.62372043769855,
+                    "RelativeTurnout": 0.10056843025798
+                },
+                {
+                    "Name": "Marketing",
+                    "Voters": 2,
+                    "NonVoters": 406,
+                    "Eligible": 408,
+                    "IsOtherItem": false,
+                    "Turnout": 0.490196078431372,
+                    "RelativeTurnout": 0.00437254044599912
+                },
+                {
+                    "Name": "Mathematics",
+                    "Voters": 33,
+                    "NonVoters": 1995,
+                    "Eligible": 2028,
+                    "IsOtherItem": false,
+                    "Turnout": 1.62721893491124,
+                    "RelativeTurnout": 0.0721469173589856
+                },
+                {
+                    "Name": "Mechanical Engineering",
+                    "Voters": 7,
+                    "NonVoters": 1116,
+                    "Eligible": 1123,
+                    "IsOtherItem": false,
+                    "Turnout": 0.6233303650935,
+                    "RelativeTurnout": 0.0153038915609969
+                },
+                {
+                    "Name": "Metabolism and Systems Science",
+                    "Voters": 0,
+                    "NonVoters": 46,
+                    "Eligible": 46,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Metallurgy & Materials",
+                    "Voters": 9,
+                    "NonVoters": 562,
+                    "Eligible": 571,
+                    "IsOtherItem": false,
+                    "Turnout": 1.57618213660245,
+                    "RelativeTurnout": 0.0196764320069961
+                },
+                {
+                    "Name": "Modern Languages",
+                    "Voters": 6,
+                    "NonVoters": 464,
+                    "Eligible": 470,
+                    "IsOtherItem": false,
+                    "Turnout": 1.27659574468085,
+                    "RelativeTurnout": 0.0131176213379974
+                },
+                {
+                    "Name": "Music",
+                    "Voters": 1,
+                    "NonVoters": 195,
+                    "Eligible": 196,
+                    "IsOtherItem": false,
+                    "Turnout": 0.510204081632653,
+                    "RelativeTurnout": 0.00218627022299956
+                },
+                {
+                    "Name": "Nursing and Midwifery",
+                    "Voters": 2,
+                    "NonVoters": 882,
+                    "Eligible": 884,
+                    "IsOtherItem": false,
+                    "Turnout": 0.226244343891403,
+                    "RelativeTurnout": 0.00437254044599912
+                },
+                {
+                    "Name": "People and Organisational Deve",
+                    "Voters": 0,
+                    "NonVoters": 42,
+                    "Eligible": 42,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Pharmacy",
+                    "Voters": 15,
+                    "NonVoters": 670,
+                    "Eligible": 685,
+                    "IsOtherItem": false,
+                    "Turnout": 2.18978102189781,
+                    "RelativeTurnout": 0.0327940533449934
+                },
+                {
+                    "Name": "Phil, Theol & Religion",
+                    "Voters": 3,
+                    "NonVoters": 389,
+                    "Eligible": 392,
+                    "IsOtherItem": false,
+                    "Turnout": 0.76530612244898,
+                    "RelativeTurnout": 0.00655881066899869
+                },
+                {
+                    "Name": "Philosophy",
+                    "Voters": 5,
+                    "NonVoters": 378,
+                    "Eligible": 383,
+                    "IsOtherItem": false,
+                    "Turnout": 1.30548302872063,
+                    "RelativeTurnout": 0.0109313511149978
+                },
+                {
+                    "Name": "Physics & Astronomy",
+                    "Voters": 6,
+                    "NonVoters": 797,
+                    "Eligible": 803,
+                    "IsOtherItem": false,
+                    "Turnout": 0.74719800747198,
+                    "RelativeTurnout": 0.0131176213379974
+                },
+                {
+                    "Name": "Physiotherapy",
+                    "Voters": 2,
+                    "NonVoters": 389,
+                    "Eligible": 391,
+                    "IsOtherItem": false,
+                    "Turnout": 0.51150895140665,
+                    "RelativeTurnout": 0.00437254044599912
+                },
+                {
+                    "Name": "Political Sci & Intern'tl Stud",
+                    "Voters": 22,
+                    "NonVoters": 1014,
+                    "Eligible": 1036,
+                    "IsOtherItem": false,
+                    "Turnout": 2.12355212355212,
+                    "RelativeTurnout": 0.0480979449059904
+                },
+                {
+                    "Name": "School of Biosciences",
+                    "Voters": 14,
+                    "NonVoters": 1349,
+                    "Eligible": 1363,
+                    "IsOtherItem": false,
+                    "Turnout": 1.02714600146735,
+                    "RelativeTurnout": 0.0306077831219939
+                },
+                {
+                    "Name": "School of Education",
+                    "Voters": 0,
+                    "NonVoters": 102,
+                    "Eligible": 102,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "School of Psychology",
+                    "Voters": 23,
+                    "NonVoters": 1833,
+                    "Eligible": 1856,
+                    "IsOtherItem": false,
+                    "Turnout": 1.23922413793103,
+                    "RelativeTurnout": 0.0502842151289899
+                },
+                {
+                    "Name": "Shakespeare Institute",
+                    "Voters": 0,
+                    "NonVoters": 158,
+                    "Eligible": 158,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Soc Policy, Sociology & Crimin",
+                    "Voters": 13,
+                    "NonVoters": 1071,
+                    "Eligible": 1084,
+                    "IsOtherItem": false,
+                    "Turnout": 1.19926199261993,
+                    "RelativeTurnout": 0.0284215128989943
+                },
+                {
+                    "Name": "Social Work & Social Care",
+                    "Voters": 1,
+                    "NonVoters": 385,
+                    "Eligible": 386,
+                    "IsOtherItem": false,
+                    "Turnout": 0.259067357512953,
+                    "RelativeTurnout": 0.00218627022299956
+                },
+                {
+                    "Name": "Sport, Ex and Rehab Sciences",
+                    "Voters": 4,
+                    "NonVoters": 1020,
+                    "Eligible": 1024,
+                    "IsOtherItem": false,
+                    "Turnout": 0.390625,
+                    "RelativeTurnout": 0.00874508089199825
+                },
+                {
+                    "Name": "Strategy and Int Business",
+                    "Voters": 9,
+                    "NonVoters": 558,
+                    "Eligible": 567,
+                    "IsOtherItem": false,
+                    "Turnout": 1.58730158730159,
+                    "RelativeTurnout": 0.0196764320069961
+                },
+                {
+                    "Name": "Teacher Education",
+                    "Voters": 0,
+                    "NonVoters": 1384,
+                    "Eligible": 1384,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Theology and Religion",
+                    "Voters": 4,
+                    "NonVoters": 275,
+                    "Eligible": 279,
+                    "IsOtherItem": false,
+                    "Turnout": 1.4336917562724,
+                    "RelativeTurnout": 0.00874508089199825
+                },
+                {
+                    "Name": "Wiley",
+                    "Voters": 0,
+                    "NonVoters": 639,
+                    "Eligible": 639,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                }
+            ]
+        },
+        {
+            "Name": "College",
+            "Items": [
+                {
+                    "Name": "All other values",
+                    "Voters": 4,
+                    "NonVoters": 1341,
+                    "Eligible": 1345,
+                    "IsOtherItem": true,
+                    "Turnout": 0.297397769516729,
+                    "RelativeTurnout": 0.00874508089199825
+                },
+                {
+                    "Name": "College of Arts and Law",
+                    "Voters": 129,
+                    "NonVoters": 6984,
+                    "Eligible": 7113,
+                    "IsOtherItem": false,
+                    "Turnout": 1.8135807676086,
+                    "RelativeTurnout": 0.282028858766944
+                },
+                {
+                    "Name": "College of Engineering and Physical Sciences",
+                    "Voters": 162,
+                    "NonVoters": 10474,
+                    "Eligible": 10636,
+                    "IsOtherItem": false,
+                    "Turnout": 1.52312899586311,
+                    "RelativeTurnout": 0.354175776125929
+                },
+                {
+                    "Name": "College of Life and Environmental Sciences",
+                    "Voters": 55,
+                    "NonVoters": 6623,
+                    "Eligible": 6678,
+                    "IsOtherItem": false,
+                    "Turnout": 0.823599880203654,
+                    "RelativeTurnout": 0.120244862264976
+                },
+                {
+                    "Name": "College of Medicine and Health",
+                    "Voters": 116,
+                    "NonVoters": 5979,
+                    "Eligible": 6095,
+                    "IsOtherItem": false,
+                    "Turnout": 1.90319934372436,
+                    "RelativeTurnout": 0.253607345867949
+                },
+                {
+                    "Name": "College of Social Sciences",
+                    "Voters": 190,
+                    "NonVoters": 13683,
+                    "Eligible": 13873,
+                    "IsOtherItem": false,
+                    "Turnout": 1.36956678440136,
+                    "RelativeTurnout": 0.415391342369917
+                }
+            ]
+        },
+        {
+            "Name": "Course Code",
+            "Items": [
+                {
+                    "Name": "All other values",
+                    "Voters": 656,
+                    "NonVoters": 45084,
+                    "Eligible": 45740,
+                    "IsOtherItem": true,
+                    "Turnout": 1.43419326628771,
+                    "RelativeTurnout": 1.43419326628771
+                }
+            ]
+        },
+        {
+            "Name": "Study Location",
+            "Items": [
+                {
+                    "Name": "All other values",
+                    "Voters": 0,
+                    "NonVoters": 51,
+                    "Eligible": 51,
+                    "IsOtherItem": true,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Birmingham",
+                    "Voters": 654,
+                    "NonVoters": 36777,
+                    "Eligible": 37431,
+                    "IsOtherItem": false,
+                    "Turnout": 1.74721487537068,
+                    "RelativeTurnout": 1.42982072584171
+                },
+                {
+                    "Name": "Distance Education",
+                    "Voters": 1,
+                    "NonVoters": 3190,
+                    "Eligible": 3191,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0313381385145722,
+                    "RelativeTurnout": 0.00218627022299956
+                },
+                {
+                    "Name": "Dubai",
+                    "Voters": 0,
+                    "NonVoters": 2012,
+                    "Eligible": 2012,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Joint Institutions",
+                    "Voters": 1,
+                    "NonVoters": 430,
+                    "Eligible": 431,
+                    "IsOtherItem": false,
+                    "Turnout": 0.232018561484919,
+                    "RelativeTurnout": 0.00218627022299956
+                },
+                {
+                    "Name": "Totally Taught Abroad",
+                    "Voters": 0,
+                    "NonVoters": 1681,
+                    "Eligible": 1681,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                },
+                {
+                    "Name": "Validated",
+                    "Voters": 0,
+                    "NonVoters": 943,
+                    "Eligible": 943,
+                    "IsOtherItem": false,
+                    "Turnout": 0.0,
+                    "RelativeTurnout": 0.0
+                }
+            ]
+        }
+    ],
+    "Turnout": 1.43419326628771
+}
